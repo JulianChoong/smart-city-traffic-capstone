@@ -1,0 +1,9 @@
+2026-12-22 01:16:19 | INFO     | traffic_cli | Command invoked: query with arguments {'datetime': '2017-05-03 08:00'}
+2026-12-22 01:16:19 | INFO     | traffic_cli | Loaded 40529 processed hourly records
+2026-12-22 01:16:19 | INFO     | traffic_cli | Command query completed
+2026-12-22 01:17:02 | INFO     | traffic_cli | Command invoked: recommend with arguments {'day_type': 'weekday', 'earliest': 9, 'latest': 14, 'window': 1, 'weather': None}
+2026-12-22 01:17:02 | INFO     | traffic_cli | Loaded 40529 processed hourly records
+2026-12-22 01:17:03 | INFO     | traffic_cli | Command recommend completed
+2026-12-22 01:17:59 | INFO     | traffic_cli | Command invoked: query with arguments {'datetime': '3 May'}
+2026-12-22 01:17:59 | INFO     | traffic_cli | Loaded 40529 processed hourly records
+2026-12-22 01:17:59 | ERROR    | traffic_cli | Invalid input for 'query': '3 May' is not a valid date/time. Use YYYY-MM-DD HH:MM, e.g. 2017-05-03 08:00

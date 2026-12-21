@@ -1,0 +1,40 @@
+2026-12-22 01:23:35 | INFO     | pipeline            | Pipeline started (input=Metro_Interstate_Traffic_Volume.csv, debug=True)
+2026-12-22 01:23:35 | INFO     | pipeline            | Loaded raw file Metro_Interstate_Traffic_Volume.csv: 48204 rows x 9 columns
+2026-12-22 01:23:35 | INFO     | pipeline            | Schema validated: all 9 expected columns present ['holiday', 'temp', 'rain_1h', 'snow_1h', 'clouds_all', 'weather_main', 'weather_description', 'date_time', 'traffic_volume']
+2026-12-22 01:23:35 | INFO     | pipeline            | Standardise 'holiday': no inconsistent values found
+2026-12-22 01:23:35 | INFO     | pipeline            | Standardise 'weather_main': no inconsistent values found
+2026-12-22 01:23:35 | WARNING  | pipeline            | Standardise 'weather_description': 1730 rows modified (reason: inconsistent case/whitespace or blank label)
+2026-12-22 01:23:35 | INFO     | pipeline            | Numeric columns checked: ['temp', 'rain_1h', 'snow_1h', 'clouds_all', 'traffic_volume']
+2026-12-22 01:23:35 | INFO     | pipeline            | Parsed date_time: 2012-10-02 09:00:00 to 2018-09-30 23:00:00 (48204 rows, sorted chronologically)
+2026-12-22 01:23:35 | WARNING  | pipeline            | Remove exact duplicates: dropped 17 rows (reason: identical in every column)
+2026-12-22 01:23:35 | WARNING  | pipeline            | Collapse repeated hours: dropped 7612 rows (reason: same hour listed once per weather label; kept the most severe label, 5430 hours had 2+ labels)
+2026-12-22 01:23:35 | WARNING  | pipeline            | Propagate holiday flag: 1150 rows modified across 53 holiday dates (reason: source labels only the 00:00 hour of a holiday)
+2026-12-22 01:23:35 | WARNING  | pipeline            | Impossible values in 'temp': 10 rows set to missing for imputation (reason: outside plausible range 220.0-330.0; e.g. [0.0])
+2026-12-22 01:23:35 | WARNING  | pipeline            | Impossible values in 'rain_1h': 1 rows set to missing for imputation (reason: outside plausible range 0.0-300.0; e.g. [9831.3])
+2026-12-22 01:23:35 | INFO     | pipeline            | Range check 'snow_1h': all values within 0.0-50.0
+2026-12-22 01:23:35 | INFO     | pipeline            | Range check 'clouds_all': all values within 0.0-100.0
+2026-12-22 01:23:35 | WARNING  | pipeline            | Implausible traffic_volume: dropped 46 rows (reason: < 100 vehicles/hour = likely road closure or sensor outage) on 10 dates, e.g. ['2015-07-24', '2015-07-25', '2016-07-09', '2016-07-22']
+2026-12-22 01:23:35 | DEBUG    | pipeline            | Impute 'temp' 2014-01: 4 rows <- 259.91 (median of 2014-01)
+2026-12-22 01:23:35 | DEBUG    | pipeline            | Impute 'temp' 2014-02: 6 rows <- 259.52 (median of 2014-02)
+2026-12-22 01:23:35 | WARNING  | pipeline            | Impute 'temp': 10 rows imputed (reason: missing or impossible reading; monthly median used)
+2026-12-22 01:23:35 | DEBUG    | pipeline            | Impute 'rain_1h' 2016-07: 1 rows <- 0.00 (median of 2016-07)
+2026-12-22 01:23:35 | WARNING  | pipeline            | Impute 'rain_1h': 1 rows imputed (reason: missing or impossible reading; monthly median used)
+2026-12-22 01:23:35 | INFO     | pipeline            | Impute 'snow_1h': no missing values
+2026-12-22 01:23:35 | INFO     | pipeline            | Impute 'clouds_all': no missing values
+2026-12-22 01:23:35 | WARNING  | pipeline            | Time coverage: 12 gaps longer than 24 h (largest 307 days 19:00:00, 2014-08-08 01:00:00 to 2015-06-11 20:00:00); left as gaps, not imputed
+2026-12-22 01:23:35 | INFO     | pipeline            | Time coverage: 40529 of the possible hourly slots recorded (77.1%)
+2026-12-22 01:23:35 | INFO     | pipeline            | Cleaning finished: 40529 rows x 10 columns, 0 missing values remain
+2026-12-22 01:23:35 | INFO     | pipeline            | Saved cleaned data to part2_python/data/processed/traffic_clean.csv
+2026-12-22 01:23:35 | INFO     | feature_engineering | Feature engineering input shape: 40529 rows x 10 columns
+2026-12-22 01:23:35 | INFO     | feature_engineering | Time features added: hour, day_of_week, month, year, is_weekend, is_holiday, is_rush_hour + 6 cyclical
+2026-12-22 01:23:35 | DEBUG    | feature_engineering | Weekend share 0.2853, holiday share 0.0297, rush-hour share 0.1701
+2026-12-22 01:23:35 | INFO     | feature_engineering | Weather features added: temp_c, 11 one-hot wx_* columns, weather_severity, is_precipitation, is_low_visibility, is_severe_weather, is_heavy_cloud
+2026-12-22 01:23:35 | DEBUG    | feature_engineering | Indicator shares: precipitation 0.2107, low visibility 0.0871, severe 0.0998, heavy cloud 0.2915
+2026-12-22 01:23:35 | INFO     | feature_engineering | Scaled features added: temp_z (z-score), clouds_scaled (min-max), rain_log_scaled (log1p + min-max)
+2026-12-22 01:23:35 | DEBUG    | feature_engineering | Scaling parameters: temp_c mean=8.2148 sd=13.0944; clouds min=0 max=100; log1p(rain) max=4.0365
+2026-12-22 01:23:35 | DEBUG    | feature_engineering | Congestion quartile thresholds: Q1=1257.0, Q2=3433.0, Q3=4954.0
+2026-12-22 01:23:35 | INFO     | feature_engineering | Target added: congestion_category (quartiles of traffic_volume) and is_congested (> 5500)
+2026-12-22 01:23:35 | DEBUG    | feature_engineering | Congestion category counts: {'Low': 10134, 'Medium': 10135, 'High': 10136, 'Severe': 10124}; is_congested share 0.1507
+2026-12-22 01:23:35 | INFO     | feature_engineering | Feature engineering output shape: 40529 rows x 48 columns (38 new columns)
+2026-12-22 01:23:36 | INFO     | pipeline            | Saved ML-ready features to part2_python/data/processed/traffic_features.csv
+2026-12-22 01:23:36 | INFO     | pipeline            | Pipeline finished successfully
