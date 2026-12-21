@@ -1,0 +1,19 @@
+# Python 3.13 (tested). Install with: python -m pip install -r requirements.txt
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.9
+scikit-learn>=1.5
+mlxtend>=0.23
+tensorflow>=2.17
+shap>=0.46
+mlflow>=3.0
+skops>=0.10
+fastapi>=0.110
+uvicorn>=0.30
+httpx>=0.27
+joblib>=1.4
+scipy>=1.13
+python-docx>=1.1
+nbformat>=5.9
+nbconvert>=7.16
+ipykernel>=6.29
