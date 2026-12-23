@@ -1,0 +1,117 @@
+{
+  "coverage": [
+    {
+      "date_time": 2012,
+      "hours_recorded": 2103,
+      "hours_in_year": 8784,
+      "share_recorded": 0.239
+    },
+    {
+      "date_time": 2013,
+      "hours_recorded": 7294,
+      "hours_in_year": 8760,
+      "share_recorded": 0.833
+    },
+    {
+      "date_time": 2014,
+      "hours_recorded": 4501,
+      "hours_in_year": 8760,
+      "share_recorded": 0.514
+    },
+    {
+      "date_time": 2015,
+      "hours_recorded": 3590,
+      "hours_in_year": 8760,
+      "share_recorded": 0.41
+    },
+    {
+      "date_time": 2016,
+      "hours_recorded": 7795,
+      "hours_in_year": 8784,
+      "share_recorded": 0.887
+    },
+    {
+      "date_time": 2017,
+      "hours_recorded": 8713,
+      "hours_in_year": 8760,
+      "share_recorded": 0.995
+    },
+    {
+      "date_time": 2018,
+      "hours_recorded": 6533,
+      "hours_in_year": 8760,
+      "share_recorded": 0.746
+    }
+  ],
+  "proxy_composition": {
+    "Snow": 1269,
+    "Mist": 863,
+    "Thunderstorm": 433,
+    "Haze": 396,
+    "Fog": 224,
+    "Smoke": 5,
+    "Squall": 1
+  },
+  "proxy_weekday_share": 0.847,
+  "mae_by_weather": {
+    "Clear": 218.0,
+    "Clouds": 227.0,
+    "Low visibility": 174.0,
+    "Rain": 194.0,
+    "Snow": 463.0,
+    "Thunderstorm/Squall": 198.0
+  },
+  "mae_by_day_type": {
+    "Holiday": 546.0,
+    "Weekday": 206.0,
+    "Weekend": 276.0
+  },
+  "mae_by_hour_band": {
+    "Night 00-05": 87.0,
+    "Morning peak 06-09": 309.0,
+    "Midday 10-14": 247.0,
+    "Evening peak 15-18": 343.0,
+    "Evening 19-23": 260.0
+  },
+  "recall_by_weather": {
+    "Fog": 0.932,
+    "Haze": 0.893,
+    "Mist": 0.945,
+    "Smoke": 0.0,
+    "Snow": 0.944,
+    "Thunderstorm": 0.972
+  },
+  "resources": [
+    {
+      "model": "Logistic regression (risk)",
+      "training seconds": "0.1",
+      "file size MB": "-"
+    },
+    {
+      "model": "Random forest (risk)",
+      "training seconds": "0.6",
+      "file size MB": "4.17"
+    },
+    {
+      "model": "Linear regression (volume)",
+      "training seconds": "0.0",
+      "file size MB": "-"
+    },
+    {
+      "model": "Random forest (volume)",
+      "training seconds": "3.4",
+      "file size MB": "13.8"
+    },
+    {
+      "model": "LSTM (next hour)",
+      "training seconds": "22.4",
+      "file size MB": "0.08"
+    },
+    {
+      "model": "Random forest (next hour, for SHAP)",
+      "training seconds": "3.3",
+      "file size MB": "not saved"
+    }
+  ],
+  "mlflow_folder_mb": 22.4
+}

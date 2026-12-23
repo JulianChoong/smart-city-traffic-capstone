@@ -1,0 +1,8 @@
+2026-12-23 22:02:21,284 | INFO | __main__ | Loaded 40529 feature rows and 8733 test-year predictions
+2026-12-23 22:02:21,305 | INFO | __main__ | Largest gap: 2014-08-08 01:00:00 to 2015-06-11 20:00:00 (307 days 19:00:00)
+2026-12-23 22:02:21,319 | INFO | __main__ | Rain gauge: 1901 hours labelled rain/drizzle/thunderstorm but 0 mm recorded between Nov 2016 and Jul 2018
+2026-12-23 22:02:21,343 | INFO | __main__ | High-risk hours: 3191; on weekdays: 84.7%
+2026-12-23 22:02:21,382 | INFO | __main__ | Regression MAE by day type: {'Holiday': 546.0, 'Weekday': 206.0, 'Weekend': 276.0}
+2026-12-23 22:02:21,657 | INFO | __main__ | Figure saved: part3_machine_learning/figures/t7_error_by_condition.png
+2026-12-23 22:02:21,737 | INFO | __main__ | MLflow folder: 22.4 MB
+2026-12-23 22:02:21,747 | INFO | __main__ | Saved results/t7_responsible_ai_evidence.json
