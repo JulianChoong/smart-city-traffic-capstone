@@ -1,0 +1,11 @@
+2026-12-23 22:01:03,686 | INFO | __main__ | Loaded Part 2 features: 40529 rows x 48 columns
+2026-12-23 22:01:09,034 | INFO | __main__ | K-means tried for K = 2 to 8 (one MLflow run each)
+2026-12-23 22:01:09,277 | INFO | __main__ | Cluster 0 (Night, quiet): 11062 hours, average hour 3.0, average volume 866
+2026-12-23 22:01:09,278 | INFO | __main__ | Cluster 1 (Daytime, busy): 14807 hours, average hour 12.2, average volume 5114
+2026-12-23 22:01:09,279 | INFO | __main__ | Cluster 2 (Bad weather (any time)): 7098 hours, average hour 13.7, average volume 3961
+2026-12-23 22:01:09,280 | INFO | __main__ | Cluster 3 (Evening, easing): 7562 hours, average hour 20.6, average volume 2659
+2026-12-23 22:01:09,546 | INFO | __main__ | Figure saved: part3_machine_learning/figures/t2_kmeans_clusters.png
+2026-12-23 22:01:09,721 | INFO | __main__ | Baskets: 40529 hours x 18 items
+2026-12-23 22:01:09,781 | INFO | __main__ | Frequent itemsets: 237, rules predicting congestion: 102
+2026-12-23 22:01:09,796 | INFO | __main__ | Saved results/t2_top_rules.csv
+2026-12-23 22:01:09,810 | INFO | __main__ | Saved results/t2_cluster_profile.csv

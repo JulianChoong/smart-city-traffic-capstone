@@ -1,0 +1,46 @@
+{
+  "features": [
+    "hour",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "day_of_week_sin",
+    "day_of_week_cos",
+    "is_holiday",
+    "temp_c",
+    "clouds_all",
+    "rain_1h",
+    "snow_1h",
+    "wx_Clear",
+    "wx_Clouds",
+    "wx_Drizzle",
+    "wx_Fog",
+    "wx_Haze",
+    "wx_Mist",
+    "wx_Rain",
+    "wx_Smoke",
+    "wx_Snow",
+    "wx_Squall",
+    "wx_Thunderstorm"
+  ],
+  "weather_types": [
+    "Clear",
+    "Clouds",
+    "Drizzle",
+    "Fog",
+    "Haze",
+    "Mist",
+    "Rain",
+    "Smoke",
+    "Snow",
+    "Squall",
+    "Thunderstorm"
+  ],
+  "quartiles": [
+    1257.0,
+    3433.0,
+    4954.0
+  ]
+}

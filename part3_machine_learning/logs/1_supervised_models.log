@@ -1,0 +1,17 @@
+2026-12-23 22:00:17,487 | INFO | __main__ | Loaded Part 2 features: 40529 rows x 48 columns
+2026-12-23 22:00:17,509 | INFO | __main__ | Quartiles: Q1=1257, Q2=3433, Q3=4954
+2026-12-23 22:00:17,509 | INFO | __main__ | High-risk hours: 3191 of 40529 (7.87%)
+2026-12-23 22:00:17,516 | INFO | __main__ | Feature set: 24 columns
+2026-12-23 22:00:17,532 | INFO | __main__ | Train: 31796 rows, test: 8733 rows
+2026-12-23 22:00:17,533 | INFO | __main__ | High-risk share - train: 7.35%, test: 9.77%
+2026-12-23 22:00:33,800 | INFO | __main__ | logistic_regression: F1 0.9079, ROC AUC 0.9954 (0.1 s)
+2026-12-23 22:00:40,314 | INFO | __main__ | random_forest: F1 0.9326, ROC AUC 0.9971 (0.6 s)
+2026-12-23 22:00:40,326 | INFO | __main__ | Baseline accuracy if every hour is predicted 'not high risk': 0.9023
+2026-12-23 22:00:40,472 | INFO | __main__ | Figure saved: part3_machine_learning/figures/t1_confusion_matrix.png
+2026-12-23 22:00:46,218 | INFO | __main__ | linear_regression: MAE 803.1, R2 0.7342 (0.0 s)
+2026-12-23 22:00:55,510 | INFO | __main__ | random_forest: MAE 236.2, R2 0.9593 (3.4 s)
+2026-12-23 22:00:55,649 | INFO | __main__ | Figure saved: part3_machine_learning/figures/t1_actual_vs_predicted.png
+2026-12-23 22:00:55,733 | INFO | __main__ | traffic-risk-classifier: 2 versions, champion = version 2 (random forest)
+2026-12-23 22:00:55,741 | INFO | __main__ | traffic-volume-regressor: 2 versions, champion = version 2 (random forest)
+2026-12-23 22:00:55,777 | INFO | __main__ | Models saved to part3_machine_learning/models
+2026-12-23 22:00:55,891 | INFO | __main__ | Saved results/test_predictions.csv (8733 rows) and results/t1_model_scores.csv

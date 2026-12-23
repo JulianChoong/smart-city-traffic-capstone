@@ -1,0 +1,11 @@
+2026-12-23 22:01:25,213 | INFO | __main__ | Loaded Part 2 features: 40529 rows x 48 columns
+2026-12-23 22:01:25,237 | INFO | __main__ | Windows: 28697 (dropped 11832 hours next to gaps); train 20393, test 8304
+2026-12-23 22:01:25,334 | WARNING | tensorflow | TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-12-23 22:01:47,780 | INFO | __main__ | LSTM trained for 20 epochs in 22.4 s
+2026-12-23 22:01:48,398 | INFO | __main__ | LSTM test MAE 179.5, R2 0.9810
+2026-12-23 22:01:48,524 | INFO | __main__ | Figure saved: part3_machine_learning/figures/t3_lstm_forecast.png
+2026-12-23 22:01:49,629 | INFO | __main__ | LSTM saved to models/lstm_next_hour.keras and logged in MLflow
+2026-12-23 22:01:53,024 | INFO | __main__ | Random forest next-hour MAE 152.2 (3.3 s)
+2026-12-23 22:01:55,917 | INFO | __main__ | Figure saved: part3_machine_learning/figures/t3_shap_summary.png
+2026-12-23 22:01:56,444 | INFO | __main__ | Figure saved: part3_machine_learning/figures/t3_shap_local_example.png
+2026-12-23 22:01:56,571 | INFO | __main__ | Saved results/t3_lstm_results.json

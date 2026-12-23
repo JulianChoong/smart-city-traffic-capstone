@@ -1,0 +1,5 @@
+,model,accuracy,precision,recall,f1,roc_auc,train_seconds,mae,r2
+classification,logistic_regression,0.9818,0.897,0.9191,0.9079,0.9954,0.0952,,
+classification,random_forest,0.9867,0.9241,0.9414,0.9326,0.9971,0.5817,,
+regression,linear_regression,,,,,,0.013,803.1201,0.7342
+regression,random_forest,,,,,,3.4025,236.221,0.9593

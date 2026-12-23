@@ -1,0 +1,11 @@
+rule in plain words,support,confidence,lift
+Clouds + Night (00-05) + Weekend -> Low congestion in 91% of cases (3.65 times more likely than usual),0.017,0.912,3.646
+Low visibility + Morning peak (06-09) + Weekday -> Severe congestion in 91% of cases (3.63 times more likely than usual),0.016,0.907,3.632
+Night (00-05) + Weekend -> Low congestion in 90% of cases (3.60 times more likely than usual),0.064,0.9,3.598
+Clear + Night (00-05) + Weekend -> Low congestion in 89% of cases (3.54 times more likely than usual),0.027,0.885,3.541
+Morning peak (06-09) + Rain + Weekday -> Severe congestion in 88% of cases (3.52 times more likely than usual),0.012,0.879,3.52
+Night (00-05) + Snow -> Low congestion in 87% of cases (3.49 times more likely than usual),0.016,0.872,3.488
+Clouds + Evening peak (15-18) + Weekend -> High congestion in 87% of cases (3.47 times more likely than usual),0.019,0.867,3.467
+Clear + Morning peak (06-09) + Weekday -> Severe congestion in 86% of cases (3.46 times more likely than usual),0.028,0.865,3.462
+Clear + Evening peak (15-18) + Weekend -> High congestion in 86% of cases (3.45 times more likely than usual),0.012,0.864,3.454
+Clouds + Night (00-05) -> Low congestion in 86% of cases (3.44 times more likely than usual),0.059,0.86,3.44

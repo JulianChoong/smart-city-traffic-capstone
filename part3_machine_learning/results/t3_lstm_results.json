@@ -1,0 +1,23 @@
+{
+  "windows_train": 20393,
+  "windows_test": 8304,
+  "lstm_mae": 179.482,
+  "lstm_r2": 0.981,
+  "lstm_epochs": 20,
+  "lstm_seconds": 22.4,
+  "previous_hour_mae": 588.71,
+  "same_hour_yesterday_mae": 567.829,
+  "tree_mae": 152.151,
+  "tree_seconds": 3.3,
+  "shap_importance": {
+    "volume_1h_before": 1508.5,
+    "hour": 499.3,
+    "volume_24h_before": 107.6,
+    "volume_2h_before": 90.2,
+    "volume_3h_before": 55.2,
+    "day_of_week": 50.1,
+    "temp_c": 8.0,
+    "weather_severity": 2.3,
+    "is_holiday": 0.2
+  }
+}

@@ -1,0 +1,5 @@
+cluster,hours,average_hour,average_volume,average_severity,weekend_share,name
+0,11062,2.96,865.87,1.15,0.37,"Night, quiet"
+1,14807,12.19,5113.67,0.71,0.22,"Daytime, busy"
+2,7098,13.71,3961.16,3.4,0.25,Bad weather (any time)
+3,7562,20.64,2658.68,0.61,0.32,"Evening, easing"
