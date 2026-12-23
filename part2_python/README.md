@@ -1,7 +1,7 @@
 # Part 2: Reproducible Traffic Analytics Pipeline (capstone_part2)
 
 This folder cleans the raw traffic data, creates features for machine learning, draws five charts and provides a small
-command-line application. The method and findings are in `Part2_Report.docx`.
+command-line application. The method and findings are in `Part2_Report.pdf`.
 
 ## Project structure
 | File or folder | Content |
@@ -15,7 +15,7 @@ command-line application. The method and findings are in `Part2_Report.docx`.
 | `figures/` | The five charts |
 | `pipeline.log` | Log of a normal run |
 | `logs/` | Application log, two error examples and one debug example |
-| `Part2_Report.docx` / `.md` | Report |
+| `Part2_Report.pdf` | Report |
 
 ## How to run
 Run all commands from the main project folder, one level above `part2_python`.
