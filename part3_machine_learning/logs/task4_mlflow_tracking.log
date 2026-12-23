@@ -1,0 +1,3 @@
+2026-12-24 00:18:24,034 | INFO | __main__ | MLflow store: 5 experiments, 13 runs
+2026-12-24 00:18:24,233 | INFO | __main__ | Registry: 4 model versions
+2026-12-24 00:18:27,392 | INFO | __main__ | Champion loaded from the registry; same predictions as the saved file: True

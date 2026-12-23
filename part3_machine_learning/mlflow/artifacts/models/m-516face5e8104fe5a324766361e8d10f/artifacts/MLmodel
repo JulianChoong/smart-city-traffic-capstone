@@ -1,0 +1,51 @@
+artifact_path: file:///C:/Users/julia/NUS-Course/Week-33/my-capstone/part3_machine_learning/mlflow/artifacts/models/m-516face5e8104fe5a324766361e8d10f/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.17
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-516face5e8104fe5a324766361e8d10f
+model_size_bytes: 15097
+model_uuid: m-516face5e8104fe5a324766361e8d10f
+prompts: null
+run_id: f12448ce4fb646d2b492f6ad6fb2f997
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "hour", "required": true}, {"type": "double",
+    "name": "day_of_week", "required": true}, {"type": "double", "name": "month",
+    "required": true}, {"type": "double", "name": "is_weekend", "required": true},
+    {"type": "double", "name": "hour_sin", "required": true}, {"type": "double", "name":
+    "hour_cos", "required": true}, {"type": "double", "name": "day_of_week_sin", "required":
+    true}, {"type": "double", "name": "day_of_week_cos", "required": true}, {"type":
+    "double", "name": "is_holiday", "required": true}, {"type": "double", "name":
+    "temp_c", "required": true}, {"type": "double", "name": "clouds_all", "required":
+    true}, {"type": "double", "name": "rain_1h", "required": true}, {"type": "double",
+    "name": "snow_1h", "required": true}, {"type": "double", "name": "wx_Clear", "required":
+    true}, {"type": "double", "name": "wx_Clouds", "required": true}, {"type": "double",
+    "name": "wx_Drizzle", "required": true}, {"type": "double", "name": "wx_Fog",
+    "required": true}, {"type": "double", "name": "wx_Haze", "required": true}, {"type":
+    "double", "name": "wx_Mist", "required": true}, {"type": "double", "name": "wx_Rain",
+    "required": true}, {"type": "double", "name": "wx_Smoke", "required": true}, {"type":
+    "double", "name": "wx_Snow", "required": true}, {"type": "double", "name": "wx_Squall",
+    "required": true}, {"type": "double", "name": "wx_Thunderstorm", "required": true}]'
+  outputs: '[{"type": "double", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-23 14:00:40.580554'
