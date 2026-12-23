@@ -1,0 +1,16 @@
+2026-12-23 22:02:04,305 | INFO | __main__ | Loaded 40529 hours of history and the champion regression model
+2026-12-23 22:02:04,382 | INFO | __main__ | Recommendation (Weekday, Clear, month 5, 09-14 h): 10:00-11:00
+2026-12-23 22:02:04,407 | INFO | __main__ | Recommendation (Weekday, Clear, month 5, 06-09 h): 09:00-10:00
+2026-12-23 22:02:04,430 | INFO | __main__ | Recommendation (Weekday, Snow, month 1, 06-09 h): 09:00-10:00
+2026-12-23 22:02:04,450 | INFO | __main__ | Recommendation (Weekday, Clear, month 5, 14-19 h): 18:00-20:00
+2026-12-23 22:02:04,470 | INFO | __main__ | Recommendation (Weekend, Clear, month 7, 08-20 h): 08:00-10:00
+2026-12-23 22:02:04,486 | INFO | __main__ | Recommendation (Holiday, Rain, month 7, 08-18 h): 08:00-09:00
+2026-12-23 22:02:04,490 | ERROR | __main__ | Invalid input: weather must be one of ['Clear', 'Clouds', 'Drizzle', 'Fog', 'Haze', 'Mist', 'Rain', 'Smoke', 'Snow', 'Squall', 'Thunderstorm']
+2026-12-23 22:02:04,647 | INFO | __main__ | Figure saved: part3_machine_learning/figures/t5_recommendation_example.png
+2026-12-23 22:02:04,728 | INFO | __main__ | Recommendation (Weekday, Clear, month 5, 09-14 h): 10:00-11:00
+2026-12-23 22:02:04,749 | INFO | __main__ | Recommendation (Weekday, Clouds, month 5, 06-09 h): 09:00-10:00
+2026-12-23 22:02:04,771 | INFO | __main__ | Recommendation (Weekday, Rain, month 5, 14-18 h): 18:00-19:00
+2026-12-23 22:02:04,792 | INFO | __main__ | Recommendation (Weekday, Snow, month 1, 06-09 h): 09:00-10:00
+2026-12-23 22:02:04,812 | INFO | __main__ | Recommendation (Weekend, Clear, month 7, 08-20 h): 08:00-09:00
+2026-12-23 22:02:04,831 | INFO | __main__ | Recommendation (Weekend, Clouds, month 7, 08-20 h): 08:00-09:00
+2026-12-23 22:02:04,836 | INFO | __main__ | Saved results/t5_recommender_check.csv

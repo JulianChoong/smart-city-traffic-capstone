@@ -1,0 +1,11 @@
+2026-12-23 22:02:29,002 | INFO | app | Models loaded: 24 features, 11 weather types
+2026-12-23 22:02:29,086 | INFO | httpx2 | HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+2026-12-23 22:02:29,149 | INFO | app | Prediction for 2018-05-02 08:00, Clear: 5842 vehicles (Severe), risk 0.003
+2026-12-23 22:02:29,152 | INFO | httpx2 | HTTP Request: POST http://testserver/predict "HTTP/1.1 200 OK"
+2026-12-23 22:02:29,179 | INFO | app | Prediction for 2018-01-17 08:00, Snow: 5380 vehicles (Severe), risk 0.803
+2026-12-23 22:02:29,181 | INFO | httpx2 | HTTP Request: POST http://testserver/predict "HTTP/1.1 200 OK"
+2026-12-23 22:02:29,205 | INFO | app | Prediction for 2018-03-04 02:00, Fog: 660 vehicles (Low), risk 0.008
+2026-12-23 22:02:29,207 | INFO | httpx2 | HTTP Request: POST http://testserver/predict "HTTP/1.1 200 OK"
+2026-12-23 22:02:29,221 | ERROR | app | Invalid weather_main 'Tornado'
+2026-12-23 22:02:29,223 | INFO | httpx2 | HTTP Request: POST http://testserver/predict "HTTP/1.1 422 Unprocessable Content"
+2026-12-23 22:02:29,231 | INFO | httpx2 | HTTP Request: POST http://testserver/predict "HTTP/1.1 422 Unprocessable Content"

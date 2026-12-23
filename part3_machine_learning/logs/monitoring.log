@@ -1,0 +1,16 @@
+2026-12-23 22:02:12,268 | INFO | __main__ | Loaded 8733 test-year predictions; expected MAE from Notebook 1 = 236.2
+2026-12-23 22:02:12,296 | INFO | __main__ | 2017-10 PASS (MAE 217)
+2026-12-23 22:02:12,297 | INFO | __main__ | 2017-11 PASS (MAE 289)
+2026-12-23 22:02:12,297 | WARNING | __main__ | 2017-12 ALERT: error +45% vs expected
+2026-12-23 22:02:12,298 | WARNING | __main__ | 2018-01 ALERT: error +32% vs expected
+2026-12-23 22:02:12,298 | INFO | __main__ | 2018-02 PASS (MAE 245)
+2026-12-23 22:02:12,298 | INFO | __main__ | 2018-03 PASS (MAE 229)
+2026-12-23 22:02:12,299 | WARNING | __main__ | 2018-04 ALERT: error +33% vs expected; temperature -4.3 °C vs usual
+2026-12-23 22:02:12,299 | WARNING | __main__ | 2018-05 ALERT: temperature +4.3 °C vs usual
+2026-12-23 22:02:12,300 | INFO | __main__ | 2018-06 PASS (MAE 158)
+2026-12-23 22:02:12,300 | INFO | __main__ | 2018-07 PASS (MAE 179)
+2026-12-23 22:02:12,300 | WARNING | __main__ | 2018-08 ALERT: rain readings in 25% of hours (usual 7%)
+2026-12-23 22:02:12,301 | WARNING | __main__ | 2018-09 ALERT: rain readings in 30% of hours (usual 7%)
+2026-12-23 22:02:12,307 | INFO | __main__ | Monitoring: 6 PASS, 6 ALERT
+2026-12-23 22:02:12,686 | INFO | __main__ | Figure saved: part3_machine_learning/figures/t6_monitoring_dashboard.png
+2026-12-23 22:02:14,180 | INFO | __main__ | Monitoring run logged in MLflow
